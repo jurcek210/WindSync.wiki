@@ -47,3 +47,57 @@ city “city_name” {
 };
 ```
 
+## Ključne besede
+### Konstrukti
+### ZelenaMreža
+je glavnih konstrukt jezika, ki ustvari GEOJson Feature-Collection, ker je lahko po GEOjson standardu Feature-Collection le en se lahko pojavi le enkrat.
+```
+zelenaMreza "name" {
+          bloki...
+}
+```
+
+### Bloki
+### Kabel
+je blok, ki lahko vsebuje enega ali več: line, bend.
+
+### ProizvajalciEnergije
+je blok, ki lahko vsebuje enega ali več: box, circle, marker.
+
+### Senzor
+je blok, ki lahko vsebuje enega ali več: marker
+
+## Ukazi WIN-15
+### Bend
+nariše krivuljo med dvema točkama pod podanim kotom.
+```
+bend(point, point, angle);
+
+```
+### Line WIN-15
+nariše črto med podanima točkama
+```
+line(point,point);
+```
+### Box WIN-15
+nariše škatlo, kjer sta podani točki nasprotnega kota.
+```
+box(point, point);
+
+```
+### Circle
+nariše krog s središčem v point in premerom.
+```
+circle(point, radius);
+
+```
+
+### Senzor
+nariše eno točko kateri lahko dodamo različne lastnosti.
+```
+
+```
+
+
+
+
