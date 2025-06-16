@@ -4,4 +4,4 @@ Dobrodošli v aplikaciji WindSync
 
 
 Priporočene strani
-[https://github.com/jurcek210/WindSync/wiki/Lastnosti](lastnosti)
+[s](https://github.com/jurcek210/WindSync/wiki/Lastnosti)
