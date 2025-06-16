@@ -67,3 +67,14 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 
 **Način implementacije:**  
 - Na strani so prikazani grafi, zemljevidi in druge vizualizacije, ki primerjajo delež in uporabo vetrne energije v Sloveniji z izbranimi državami. Podatki so pridobljeni iz zunanjih virov in predstavljeni na razumljiv način.
+
+### 4. Wind mills
+
+
+**Lokacija:** `/windmills`
+
+**Namen implementacije:**  
+- Uporabnikom omogočiti podroben pregled posamezne vetrnice, njenih tehničnih podatkov, finančne analize povračila stroškov ter prikaz proizvodnje energije.
+
+**Način implementacije:**  
+- Na strani je prikazan tip vetrnice, ključni podatki o njej (npr. nazivna moč, lokacija), ocena, kdaj se bodo povrnili stroški investicije, ter graf proizvodnje energije za preteklo leto. Podatki se pridobivajo iz baze in so vizualno predstavljeni za lažje razumevanje.
