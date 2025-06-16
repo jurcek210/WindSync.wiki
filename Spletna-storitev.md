@@ -1,4 +1,4 @@
-#LAstnosti dela spletnte storitve WindSync
+# Lstnosti dela spletne storitve WindSync
 
 🔹 Namen implementacije
 Spletna storitev omogoča spletni strani dostop do podatkovne baze prek HTTP poizvedb. Namenjena je manipulaciji in pridobivanju podatkov, povezanih z vetrnicami in meritvami vetra.
