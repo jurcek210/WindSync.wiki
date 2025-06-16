@@ -57,3 +57,13 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 
 **Način implementacije:**  
 - Na strani je prikazan seznam vseh vetrnic uporabnika z informacijami o proizvedeni energiji in deležu že povrnjenih stroškov. Podatki se pridobivajo iz baze in se dinamično prikazujejo v pregledni tabeli ali karticah.
+
+### 3. Zanimivosti
+
+**Lokacija:** `/zanimivosti`
+
+**Namen implementacije:**  
+- Uporabnikom predstaviti primerjave izkoriščanja vetrne energije med Slovenijo in drugimi državami, da se poudari potencial in možnosti razvoja.
+
+**Način implementacije:**  
+- Na strani so prikazani grafi, zemljevidi in druge vizualizacije, ki primerjajo delež in uporabo vetrne energije v Sloveniji z izbranimi državami. Podatki so pridobljeni iz zunanjih virov in predstavljeni na razumljiv način.
