@@ -17,17 +17,17 @@ Namizna aplikacija omogoča uporabnikom in administratorjem interaktivno delo z 
 
 ## Podrobnejši opis implementacij ključnih lastnosti 
 
-### 1. Začetna stran
+### 1. Začetna stran WIN-19
 - Tukaj lahko izberemo uporabnika ter lahko tudi urejamo njegove podatke. 
 ![image](https://github.com/user-attachments/assets/b53554ca-352f-4ebd-886e-792d6de23e64)
 
-### 2. Pregled vseh postavljenih vetrnic.
+### 2. Pregled vseh postavljenih vetrnic WIN-19
 - V zavihku Windmills lahko uporabnik vidi vse postavljene vetrnice.
 - Katere lahko tudi administrator ureja.
 
 ![image](https://github.com/user-attachments/assets/fcd72970-1e89-4a56-83d1-230b8ef04d51)
 
-### 3. Generiranje naključnih vetrnic.
+### 3. Generiranje naključnih vetrnic. WIN-5
 - V zavitku Generator lahko uporabnik generira vetrnice.
 - Določi lahko razpon hitrosti vetra 
 - Določi lahko koliko vetrnice želi psotaviti.
@@ -36,7 +36,7 @@ Namizna aplikacija omogoča uporabnikom in administratorjem interaktivno delo z 
 
 ![image](https://github.com/user-attachments/assets/8bdccaba-a693-4d32-a30a-337024c3a5f9)
 
-### 4. Scraper
+### 4. Scraper WIN-5
 - V zavitku Scraper. 
 - Uporabnik lahko izbere državo, iz katere želi pridobiti podatke.
 - Prikazani so podatki o vetrnicah, vključno z:
@@ -47,7 +47,7 @@ Namizna aplikacija omogoča uporabnikom in administratorjem interaktivno delo z 
 
 ![image](https://github.com/user-attachments/assets/143a9664-1aed-4b24-9fcc-d6cb618971ad)
 
-### 5. Dodajanje vetrnic
+### 5. Dodajanje vetrnic WIN-19
 - V zavitku Add windmill.
 - Uporabnik vnese naslednje podatke o vetrnici:
   - Ime vetrnice
@@ -58,7 +58,7 @@ Namizna aplikacija omogoča uporabnikom in administratorjem interaktivno delo z 
 ![image](https://github.com/user-attachments/assets/57c4d63f-2da9-4fba-ad24-5d05fa40ef0f)
 
 
-### 6. Dodajanje uporabnika
+### 6. Dodajanje uporabnika WIN-19
 - V zavitku Add user.
 - Uporabnik vnese naslednje podatke o novem uporabniku:
   - Ime
