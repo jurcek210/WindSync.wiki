@@ -20,10 +20,18 @@ Spletna storitev preko GET, POST, PUT in DELETE zahtevkov omogoča manipulacijo 
 
 ## Podrobnejši opis implementacij ključnih lastnosti
 
-### 1. 
+### 1. Podatkovna baza
+- Namen implementacije: Podatkovna baza, ki omogoča mongo shranjuje podatke.
+- Način implementacije: Za podatkovno bazo smo uporabili storitev mongoDB atlas.
 
+![image](https://github.com/user-attachments/assets/99dcacc3-19d7-4b5d-a803-2e42ec5f032f)
 
+### 2- Ustvarjanje modelov
 Geoprostorske poizvedbe (lokacijsko filtriranje),
+- Namen implementacije: Ustvarjeni modeli za objekte, ki jih želimo shranjevati v podatkovno bazo.
+- Način implementacije: Modeli so ustvarjeni z orodjem mongoose-gen.
+![image](https://github.com/user-attachments/assets/3a3e31da-befe-4082-82b5-ae1836c67aed)
+![image](https://github.com/user-attachments/assets/6f07e829-3faf-441c-8f40-a817c952f66c)
 
 Časovno filtriranje,
 
