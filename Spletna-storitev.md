@@ -18,6 +18,10 @@ Spletna storitev preko GET, POST, PUT in DELETE zahtevkov omogoča manipulacijo 
 4. JWT žetoni: Podprti JWT žetoni za lažjo avtentikacijo.
 5. Časovne poizvedbe: Pridobivanje meritev znotraj časovnega razpona.
 
+## Podrobnejši opis implementacij ključnih lastnosti
+
+### 1. 
+
 
 Geoprostorske poizvedbe (lokacijsko filtriranje),
 
