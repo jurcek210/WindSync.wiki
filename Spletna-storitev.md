@@ -1,0 +1,68 @@
+🔹 Namen implementacije
+Spletna storitev omogoča spletni strani dostop do podatkovne baze prek HTTP poizvedb. Namenjena je manipulaciji in pridobivanju podatkov, povezanih z vetrnicami in meritvami vetra.
+
+🎯 Ciljne skupine uporabnikov:
+Nosilci aplikacije Speedii, ki gostijo spletno stran in potrebujejo zanesljiv API dostop do baze podatkov.
+
+🔹 Opis rešitve
+Spletna storitev preko GET, POST, PUT in DELETE zahtevkov omogoča manipulacijo podatkovne baze. Podprte so vse osnovne CRUD funkcionalnosti, dodatno pa:
+
+Geoprostorske poizvedbe (lokacijsko filtriranje),
+
+Časovno filtriranje,
+
+JWT avtentikacija za varen dostop.
+
+🔹 Funkcionalne zahteve
+✅ Ključne funkcionalnosti:
+CRUD: Ustvarjanje, pridobivanje, posodabljanje in brisanje podatkov.
+
+Geoprostorske poizvedbe: Pridobivanje meritev znotraj določenega območja (krog ali pravokotnik).
+
+Avtentikacija: Prijava uporabnikov v sistem.
+
+JWT žetoni: Avtentikacija in avtorizacija s pomočjo JSON Web Tokens.
+
+Časovne poizvedbe: Pridobivanje podatkov v izbranem časovnem intervalu.
+
+🔹 Podrobnejši opis implementacije ključnih lastnosti
+🔸 SPEED-2 – Podatkovna baza
+Namen: Shranjevanje vseh podatkov (meritve, uporabniki, lokacije).
+
+Način implementacije: Uporabljena je MongoDB Atlas, gostovana NoSQL baza.
+
+🔸 SPEED-51 – Ustvarjanje modelov
+Namen: Definiranje podatkovnih struktur (meritve, uporabniki, vetrnice).
+
+Način implementacije: Modeli so ustvarjeni z uporabo mongoose-gen, kar omogoča enostavno validacijo in delo z MongoDB preko Mongoose knjižnice.
+
+🔸 SPEED-3 – CRUD funkcionalnosti
+Namen: Omogočanje osnovnega dostopa do podatkov (ustvarjanje, branje, posodabljanje, brisanje).
+
+Način implementacije:
+
+API uporablja Express Router, ki usmerja zahteve.
+
+Operacije se izvajajo prek MongoDB poizvedb.
+
+Vsaka operacija vrne ustrezen HTTP odgovor (status + vsebina).
+
+🔸 SPEED-43 – JWT avtentikacija
+Namen: Varno preverjanje identitete uporabnikov brez sej na strežniku.
+
+Način implementacije:
+
+Ob prijavi se generira JWT žeton, ki je podpisan s tajnim ključem.
+
+Uporabnik žeton pošilja v Authorization headerju.
+
+Middleware preveri veljavnost žetona in omogoči ali zavrne dostop.
+
+🔸 SPEED-53, SPEED-54 – Geoprostorske poizvedbe
+Namen: Pridobivanje podatkov glede na geografsko lokacijo (npr. meritve v bližini uporabnika).
+
+Način implementacije:
+
+Koordinate so shranjene v GeoJSON formatu.
+
+Poizvedbe uporabljajo MongoDB-jev geospatial index, kar omogoča hitro iskanje po lokaciji (npr. “vsi vnosi v radiju 10 km”).
