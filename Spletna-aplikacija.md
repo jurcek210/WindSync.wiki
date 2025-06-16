@@ -37,7 +37,7 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 
 ## Podrobnejši opis implementacij ključnih lastnosti 
 
-### Začetna stran  
+### 1. Začetna stran  
 
 **Lokacija:** `/`  
 
@@ -47,5 +47,13 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 **Način implementacije:**  
 - Na zemljevidu uporabnik z enim klikom izbere lokacijo, z dvema klikoma pa lahko postavi novo vetrnico in si ogleda graf za veter na izbrani točki. Ob kliku na obstoječo vetrnico se prikažejo podrobni podatki o njej.
 
+### 2. Profil uporabnika
 
 
+**Lokacija:** `/profile`
+
+**Namen implementacije:**  
+Uporabniku omogočiti pregled vseh njegovih postavljenih vetrnic ter spremljanje njihove proizvodnje energije in stanja povračila investicije.
+
+**Način implementacije:**  
+Na strani je prikazan seznam vseh vetrnic uporabnika z informacijami o proizvedeni energiji in deležu že povrnjenih stroškov. Podatki se pridobivajo iz baze in se dinamično prikazujejo v pregledni tabeli ali karticah.
