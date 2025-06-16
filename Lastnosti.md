@@ -1,2 +1,2 @@
 Naša aplikacija je sestavljena iz 4 delov, ki so opisani v naslednjih delih:
--[Spletna storitev](https://github.com/jurcek210/WindSync/wiki/Spletna-storitev)
+- [Spletna storitev](https://github.com/jurcek210/WindSync/wiki/Spletna-storitev)
