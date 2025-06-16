@@ -1,4 +1,4 @@
-# [SPEEDI](https://github.com/Asos75/speedtest/wiki)
+# [WindSync](https://github.com/jurcek210/WindSync/wiki)
 
 # [Specifikacije](https://github.com/Asos75/speedtest/wiki/Specifikacije)
 
