@@ -12,7 +12,8 @@ Namizna aplikacija omogoča uporabnikom in administratorjem interaktivno delo z 
 - Pregled vseh postavljenih vetrnic z informacijami o proizvedeni energiji in povračilu stroškov  
 - Generiranje naključnih vetrnic po Sloveniji  
 - Podrobimo lahko tudi podatke s pomočjo Scraperja 
-- Urejanje in upravljanje podatkov za administratorje  
+- Dodajanje vetrnic
+- Dodajanje uporabnika
 
 ## Podrobnejši opis implementacij ključnih lastnosti 
 
