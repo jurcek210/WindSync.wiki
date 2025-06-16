@@ -9,3 +9,17 @@ Spletna aplikacija WindSync je namenjena uporabnikom, ki želijo analizirati smi
 
 - Društva in nevladne organizacije, ki se ukvarjajo z obnovljivimi viri energije.
 
+## Opis rešitve
+
+Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določenih koordinatah po Sloveniji. Uporabnikom omogoča:
+
+- Prikaz letne povprečne hitrosti vetra za izbrano lokacijo.
+
+- Oceno letne proizvodnje energije za različne tipe vetrnic.
+
+- Izračun povračila investicije na podlagi vnesenih parametrov.
+
+- Vizualizacijo postavljenih vetrnic in njihove učinkovitosti.
+
+- Povezavo s podatki iz spletne storitve (API) za dinamičen prikaz rezultatov.
+
