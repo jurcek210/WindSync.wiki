@@ -34,3 +34,18 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 
 - Povezava z API-jem: Vmesnik za pridobivanje podatkov iz baze (npr. vetrovni podatki, lokacije, meritve).
 
+
+## Podrobnejši opis implementacij ključnih lastnosti 
+
+### Začetna stran  
+
+**Lokacija:** `/`  
+
+**Namen implementacije:**  
+Prikaz zemljevida Slovenije, ki omogoča uporabniku interakcijo z lokacijami za postavitev in pregled vetrnic.  
+
+**Način implementacije:**  
+Na zemljevidu uporabnik z enim klikom izbere lokacijo, z dvema klikoma pa lahko postavi novo vetrnico in si ogleda graf za veter na izbrani točki. Ob kliku na obstoječo vetrnico se prikažejo podrobni podatki o njej.
+
+
+
