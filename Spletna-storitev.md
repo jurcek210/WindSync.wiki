@@ -10,6 +10,15 @@ Podjetja, posamezniki in društva, ki jih zanima postavitev vetrnic in potrebuje
 ## Opis rešitve
 Spletna storitev preko GET, POST, PUT in DELETE zahtevkov omogoča manipulacijo podatkovne baze. Podprte so vse osnovne CRUD funkcionalnosti, dodatno pa:
 
+## Funkcionalne zahtev
+### Ključne funkcionalnosti
+1. CRUD: Sposobnost ustvarjanja vnosov, pridobivanja vnosov, posodabljanja vnosov in brisanja vnosov.
+2. Geoprostorske poizvedbe: Pridobivanje podatkov o meritvah znotraj kroga ali pravokotnika.
+3. Avtentikacija: Prijava v sistem.
+4. JWT žetoni: Podprti JWT žetoni za lažjo avtentikacijo.
+5. Časovne poizvedbe: Pridobivanje meritev znotraj časovnega razpona.
+
+
 Geoprostorske poizvedbe (lokacijsko filtriranje),
 
 Časovno filtriranje,
