@@ -1,14 +1,13 @@
-# Lstnosti dela spletne storitve WindSync
+# Lastnosti dela spletne storitve WindSync
 
-🔹 Namen implementacije
+## Namen implementacije
 Spletna storitev omogoča spletni strani dostop do podatkovne baze prek HTTP poizvedb. Namenjena je manipulaciji in pridobivanju podatkov, povezanih z vetrnicami in meritvami vetra.
 
-🎯 Ciljne skupine uporabnikov:
+### Ciljne skupine uporabnikov:
 Ciljne skupine uporabnikov:
 Podjetja, posamezniki in društva, ki jih zanima postavitev vetrnic in potrebujejo zanesljiv spletni dostop do podatkov o vetrovnosti, potencialni proizvodnji energije ter povračilu investicije.
 
-
-🔹 Opis rešitve
+## Opis rešitve
 Spletna storitev preko GET, POST, PUT in DELETE zahtevkov omogoča manipulacijo podatkovne baze. Podprte so vse osnovne CRUD funkcionalnosti, dodatno pa:
 
 Geoprostorske poizvedbe (lokacijsko filtriranje),
