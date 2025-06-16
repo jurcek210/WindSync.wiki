@@ -37,7 +37,7 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 
 ## Podrobnejši opis implementacij ključnih lastnosti 
 
-### 1. Začetna stran  
+### 1. Začetna stran WIN-19
 
 **Lokacija:** `/`  
 
@@ -47,7 +47,7 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 **Način implementacije:**  
 - Na zemljevidu uporabnik z enim klikom izbere lokacijo, z dvema klikoma pa lahko postavi novo vetrnico in si ogleda graf za veter na izbrani točki. Ob kliku na obstoječo vetrnico se prikažejo podrobni podatki o njej.
 
-### 2. Profil uporabnika
+### 2. Profil uporabnika WIN-19
 
 
 **Lokacija:** `/profile`
@@ -58,7 +58,7 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 **Način implementacije:**  
 - Na strani je prikazan seznam vseh vetrnic uporabnika z informacijami o proizvedeni energiji in deležu že povrnjenih stroškov. Podatki se pridobivajo iz baze in se dinamično prikazujejo v pregledni tabeli ali karticah.
 
-### 3. Zanimivosti
+### 3. Zanimivosti WIN-19
 
 **Lokacija:** `/zanimivosti`
 
@@ -68,7 +68,7 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 **Način implementacije:**  
 - Na strani so prikazani grafi, zemljevidi in druge vizualizacije, ki primerjajo delež in uporabo vetrne energije v Sloveniji z izbranimi državami. Podatki so pridobljeni iz zunanjih virov in predstavljeni na razumljiv način.
 
-### 4. Wind mills
+### 4. Wind mills WIN-19
 
 
 **Lokacija:** `/windmills`
