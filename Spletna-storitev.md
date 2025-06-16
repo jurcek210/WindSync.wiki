@@ -20,13 +20,13 @@ Spletna storitev preko GET, POST, PUT in DELETE zahtevkov omogoča manipulacijo 
 
 ## Podrobnejši opis implementacij ključnih lastnosti
 
-### 1. Podatkovna baza
+### 1. Podatkovna baza WIN-4
 - Namen implementacije: Podatkovna baza, ki omogoča mongo shranjuje podatke.
 - Način implementacije: Za podatkovno bazo smo uporabili storitev mongoDB atlas.
 
 ![image](https://github.com/user-attachments/assets/99dcacc3-19d7-4b5d-a803-2e42ec5f032f)
 
-### 2. Ustvarjanje modelov
+### 2. Ustvarjanje modelov WIN-4
 Geoprostorske poizvedbe (lokacijsko filtriranje),
 - Namen implementacije: Ustvarjeni modeli za objekte, ki jih želimo shranjevati v podatkovno bazo.
 - Način implementacije: Modeli so ustvarjeni z orodjem mongoose-gen.
@@ -34,15 +34,15 @@ Geoprostorske poizvedbe (lokacijsko filtriranje),
 ![image](https://github.com/user-attachments/assets/6f07e829-3faf-441c-8f40-a817c952f66c)
 
 
-### 3. JWT avtentikacija za varen dostop
+### 3. JWT avtentikacija za varen dostop WIN-4
 - Namen implementacije: Zagotavljanje varnosti in avtentikacije uporabnikov s pomočjo JSON Web Tokens (JWT), ki omogočajo preverjanje identitete uporabnikov brez potrebe po shranjevanju sejnjih podatkov na strežniku.
 - Način implementacije: JWT tokens se generirajo pri prijavi uporabnika, se podpišejo s skrivnim ključem in se pošljejo nazaj uporabniku. Uporabnik jih nato pošilja s vsakim poizvedbam kot del Authorization header. Express middleware preverja veljavnost in avtentičnost tokena ter omogoča ali zavrača dostop do zaščitenih virov.
 
-### 4. CRUD
+### 4. CRUD WIN-4
 - Namen implementacije: Omogočanje ustvarjanja vnosov, pridobivanja vnosov, posodabljanja vnosov in brisanja vnosov.
 - Način implementacije: Express router preusmeri poizvedbe na željeno mesto in vrne http response s pomočjo mongoDB querijev.
 
-### 5. Geoprostorske poizvedbe
+### 5. Geoprostorske poizvedbe WIN-4
 - Namen implementacije: Zagotavljanje možnost pridobivanja informacij glede na lokacijo na zemljevidu, uporabno pri pridobivanju lokacij v bližini.
 Poizvedbe uporabljajo MongoDB-jev geospatial index, kar omogoča hitro iskanje po lokaciji (npr. “vsi vnosi v radiju 10 km”).![image](https://github.com/user-attachments/assets/62c181c0-1712-4407-b61e-ffb90b209db2)
 
