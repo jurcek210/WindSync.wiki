@@ -40,7 +40,10 @@ Point: (real, real)
 
 ZelenaMreža  je zgrajen iz konstruktov, blokov in ukazov, pri čemer je konstrukt najvišji nivo jezika, ki vsebuje bloke vsak blok pa vsebuje ukaze.
 
+```
 
 city “city_name” {
     Blocks...
 };
+```
+
