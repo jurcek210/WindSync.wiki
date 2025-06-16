@@ -53,7 +53,7 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 **Lokacija:** `/profile`
 
 **Namen implementacije:**  
-Uporabniku omogočiti pregled vseh njegovih postavljenih vetrnic ter spremljanje njihove proizvodnje energije in stanja povračila investicije.
+- Uporabniku omogočiti pregled vseh njegovih postavljenih vetrnic ter spremljanje njihove proizvodnje energije in stanja povračila investicije.
 
 **Način implementacije:**  
-Na strani je prikazan seznam vseh vetrnic uporabnika z informacijami o proizvedeni energiji in deležu že povrnjenih stroškov. Podatki se pridobivajo iz baze in se dinamično prikazujejo v pregledni tabeli ali karticah.
+- Na strani je prikazan seznam vseh vetrnic uporabnika z informacijami o proizvedeni energiji in deležu že povrnjenih stroškov. Podatki se pridobivajo iz baze in se dinamično prikazujejo v pregledni tabeli ali karticah.
