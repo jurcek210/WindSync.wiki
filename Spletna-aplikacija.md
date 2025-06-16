@@ -23,3 +23,14 @@ Aplikacija ponuja celostno rešitev za analizo vetrovnega potenciala na določen
 
 - Povezavo s podatki iz spletne storitve (API) za dinamičen prikaz rezultatov.
 
+## Funkcionalne zahteve
+- Prikaz vetrovnih podatkov: Na podlagi geo-lokacije se prikaže povprečna letna hitrost vetra.
+
+- Simulacija proizvodnje: Izračun letne proizvodnje električne energije glede na izbrano vetrnico.
+
+- Povračilo investicije: Prikaz povračila glede na stroške, subvencije in proizvodnjo.
+
+- Zemljevid: Prikaz že postavljenih vetrnic ter simulacija novih.
+
+- Povezava z API-jem: Vmesnik za pridobivanje podatkov iz baze (npr. vetrovni podatki, lokacije, meritve).
+
