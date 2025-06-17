@@ -1,4 +1,4 @@
-## 📝 Registracija
+## Registracija
 
 ### 1. Odprite spletno stran **WindSync**:
 - V brskalniku kliknite gumb **"Register"**.
@@ -31,36 +31,39 @@
 
 ---
 
-## 🗺️ Začetna stran
+##  Začetna stran
 
 - Na začetni strani se prikaže zemljevid Slovenije, razdeljen po občinah.
 - Vsaka občina je obarvana glede na **povprečno hitrost vetra**.
+![image](https://github.com/user-attachments/assets/110903a5-10f8-443b-ae1f-b752309dbd1c)
 
 ---
 
-### 🌬️ 1. Postavljanje vetrnic
+### 1. Postavljanje vetrnic
 - Na zemljevidu dvokliknite poljubno točko, da se odpre stranski meni.
 - Prikaže se graf s povprečno hitrostjo vetra za izbrano lokacijo v preteklem letu.
-- V obrazcu:
   - Vnesite **ime vetrnice**.
   - Izberite **tip vetrnice**:
     - **Domača raba** (cenejše, manj zmogljive)
     - **Podjetniška raba** (dražje, a zmogljivejše)
 - Kliknite **"Shrani"** za postavitev vetrnice.
+![image](https://github.com/user-attachments/assets/69a6334f-e630-436a-86d8-a4df8d9cc531)- V obrazcu:
 
 ---
 
-### 🌀 2. Klik na vetrnice
+###  2. Klik na vetrnice
 - Kliknite na obstoječo vetrnico na zemljevidu.
 - Odpre se stranski meni z informacijami:
   - Model vetrnice
   - Skupno proizvedena energija
   - Povprečna hitrost vetra na lokaciji
+![image](https://github.com/user-attachments/assets/188165e6-17ef-45ed-9eb3-32eb551ee6a9)
 
 ---
 
-### 👤 3. Uporabniški profil
+###  3. Uporabniški profil
 - Kliknite na **"Moj profil"**, da si ogledate:
+![image](https://github.com/user-attachments/assets/e98dde42-8f83-4cd3-8b02-28221f4fa21c)
   - Vse vaše postavljene vetrnice
   - Koliko energije je vsaka proizvedla
   - Ocenjeni čas za povrnitev investicije
@@ -68,13 +71,16 @@
   - Datum postavitve
   - Proizvedena energija
   - Vrsta vetrnice itd.
+![image](https://github.com/user-attachments/assets/2e98a4aa-f22d-4c33-b569-4b658efb5dea)
 
 ---
 
-### 🌍 4. Zanimivosti
+###  4. Zanimivosti
 - Kliknite na gumb **"Zanimivosti"**.
+![image](https://github.com/user-attachments/assets/a6ba8b12-233b-4f99-a710-2d0a76ef5284)
 - Preusmerjeni boste na stran, kjer je prikazano:
   - Koliko vetrne energije proizvede posamezna država
   - Grafični prikaz za boljšo predstavo
+![image](https://github.com/user-attachments/assets/ac0614a4-ad30-451c-b2b1-417053f2e82b)
 
 ---
