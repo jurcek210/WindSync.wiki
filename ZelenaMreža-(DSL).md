@@ -87,23 +87,29 @@ nariše škatlo, kjer sta podani točki nasprotnega kota.
 box(point, point);
 
 ```
+![image](https://github.com/user-attachments/assets/bbcc1690-3c22-46ef-bae1-ce2701ea8195)
+
 ### Circle WIN-15
 nariše krog s središčem v point in premerom.
 ```
 circle(point, radius);
 
 ```
+![image](https://github.com/user-attachments/assets/ca94b95a-523f-441b-9f59-ca7ea1f0c942)
 
 ### Marker WIN-15
 nariše eno točko kateri lahko dodamo različne lastnosti.
 ```
-marker(point)(color=..., label="", value=num)
+marker(point)(color=red, label="dela", value=2)
 ```
+![image](https://github.com/user-attachments/assets/889344a5-de77-45df-a55d-550589af9c5f)
+
 ### Area WIN-15
 vrne skupno površino izbranih blokov.
 ```
 let površina = area(baterija, vetrnica)
 ```
+![image](https://github.com/user-attachments/assets/ab50babf-56fd-4277-af7d-d39dfb56e550)
 
 ### Count WIN-15
 vrne koliko je postavljenih teh elementov.
@@ -116,6 +122,8 @@ pridobimo vrednost lastnosti konstruktorja ali bloka.
 ```
 get(imeLastnosti)
 ```
+![image](https://github.com/user-attachments/assets/b9c8d1d0-b2e7-4778-94f9-bca294f8dc8d)
+
 
 ### Set WIN-15
 določimo ime in vrednost spremenlčjivke.
@@ -129,6 +137,8 @@ samodejno poveže dve točki ali bloka s črto ali krivuljo.
 connect("blok1", "blok2")
 
 ```
+![image](https://github.com/user-attachments/assets/91ebf905-a0ae-47d6-beba-588167ac6bcb)
+
 ### Sladkorček WIN-15
 omogoča krajšo in bolj berljivo obliko ukazov.
 - Primer brez sladkorčka
