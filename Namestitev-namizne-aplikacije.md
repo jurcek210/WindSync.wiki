@@ -34,7 +34,7 @@ git clone https://github.com/ime/projekt.git
 
 ---
 
-### 🧾 Koraki za namestitev
+### Koraki za namestitev
 
 #### 1. Kloniraj repozitorij
 
