@@ -169,4 +169,28 @@ zelenamreza "test" {
 # Izhod
 ![image](https://github.com/user-attachments/assets/7d3afae6-f591-450e-8687-c08c4fe093fa)
 
+# 4. Uporabe povezave s krivuljo
+```
+zelenamreza "test" {
+    let center = point(15.0, 46.0);
+    let p1a = point(14.7, 46.2);
+    let p1b = point(14.8, 46.3);
+    let p2a = point(15.2, 46.2);
+    let p2b = point(15.3, 46.3);
+
+    proizvajalci "f1" {
+        box(p1a, p1b);
+    };
+    proizvajalci "f2" {
+        box(p2a, p2b);
+    };
+    connect("f1", "f2") bend 60;
+
+
+```
+
+# Izhod
+![image](https://github.com/user-attachments/assets/22ea8678-1300-4106-8fb9-a63cbe6eda33)
+
+
 
