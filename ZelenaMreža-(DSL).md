@@ -140,6 +140,125 @@ line((14.123),(13.123));
 (14.123)--(13.123);
 ```
 
+## BNF za ZelenoMrežo
+```
+EXPR ::= KONSTRUKTOR
+ADDITIVE::= MULTIPLICATIVE 'ADDITIVE
+'ADDITIVE ::= + MULTIPLICATIVE 'ADDITIVE
+          | - MULTIPLICATIVE 'ADDITIVE
+          | ε
+
+MULTIPLICATIVE::= UNARY  'MULTIPLICATIVE
+'MULTIPLICATIVE ::= * UNARY MULTIPLICATIVE
+                | / UNARY MULTIPLICATIVE
+                | ε
+UNARY ::= + PRIMARY
+        | - PRIMARY
+        | PRIMARY
+
+AREAARGS ::= ENTITY AREAARGS2
+AREAARGS2 ::= , ENTITY AREAARGS2
+AREAARGS2 ::= ε
+GET::=( string )
+	
+PRIMARY ::= real
+          | variable2
+          | boolean
+          | get GET
+          | count ( string )
+          | area ( AREAARGS )
+TOČKA::= (ADDITIVE,ADDITIVE)
+SET::= (string , SETVALUE)
+SETVALUE ::= string | ADDITIVE
+
+PROPERTIES ::= PROPERTY | PROPERTY  ,  PROPERTIES
+
+PROPERTY ::= color = COLOR
+           | label = string
+           | value = PRIMARY
+
+ENTITY ::= string | variable
+
+COLOR ::= red
+        | green
+        | blue
+        | yellow
+        | black
+        | white
+        | gray
+        | purple
+        | orange
+        | pink
+        | brown
+        | cyan
+        | magenta
+        | rgb ( REAL , REAL , REAL )
+
+
+
+ASSIGNMENT ::=  variable = 'ASSIGNMENT    
+
+REASSIGNMENT ::= = 'REASSIGNMENT   
+
+'ASSIGNMENT ::= Točka TOČKA
+              | ADDITIVE
+              | BLOK
+              | string
+
+'REASSIGNMENT ::= Točka TOČKA
+                | ADDITIVE
+                | BLOK
+                | string
+KONSTRUKTORJI::= KONSTRUKTORNASLEDNJI KONSTRUKTORJI
+KONSTRUKTORJI::= ε
+
+KONSTRUKTORNASLEDNJI::= KONSTRUKTOR :
+
+KONSTRUKTOR::= zelenaMreža string { BLOKI }
+KONSTRUKTOR::= let ASSIGNMENT
+
+BLOKI::= BLOKNASLEDNJI BLOKI
+BLOKI::= ε
+BLOKNASLDENJI::= BLOK:
+
+BLOK ::= kabel string { KABELBODY }
+       | proizvajalciEnergije string { UKAZI }
+       | baterija string { UKAZI }
+       | senzorji { UKAZI }
+       | SET
+       | let ASSIGNMENT
+
+KABELBODY ::= UKAZI
+            | KABELLINES
+KABELLINES ::= KABELLINE KABELLINES
+             | ε
+KABELLINE ::= KABELSEGMENTS ;
+KABELSEGMENTS ::= TOČKA KABELCONT
+KABELCONT ::= -- BEND TOČKA KABELCONT
+            | -- TOČKA KABELCONT
+            | ε
+
+BEND ::= krivulja PRIMARY
+
+UKAZI::= UKAZNASLEDNJI UKAZI
+UKAZI::= ε
+UKAZNASLEDNJI::= UKAZ:
+
+
+UKAZ ::= krivulja( TOČKA, TOČKA, PRIMARY )
+       | črta( TOČKA, TOČKA )
+       | box( TOČKA, TOČKA )
+       | krog( TOČKA, PRIMARY )
+       | marker TOČKA
+       | marker ( TOČKA , PROPERTIES )
+       | let ASSIGNMENT
+       | SET
+       | connect( ENTITY, ENTITY )
+
+
+
+```
+
 
 
 
