@@ -259,6 +259,112 @@ UKAZ ::= krivulja( TOČKA, TOČKA, PRIMARY )
 
 ```
 
+## Izračun za First in Follow
+```
+FIRST(UKAZ)= {krivulja, črta, box, krog, marker, let, SET, connect}
+FOLLOW(UKAZ)={ krivulja, črta, box, krog, marker, let, SET, connect}
+
+FIRST(UKAZI)= {krivulja, črta, box, krog, marker, let, SET, connect}
+FOLLOW(UKAZI)={  }  }
+
+FIRST(UKAZNASLEDNJI)= {krivulja, črta, box, krog, marker, let, SET, connect}
+FOLLOW(UKAZNASLEDNJI)={ krivulja, črta, box, krog, marker, let, SET, connect}
+
+FIRST(KABELBODY)= {krivulja, črta, box, krog, marker, let, SET, connect, ( }
+FOLLOW(KABELBODY)={ } }
+
+FIRST(KABELLINES)= {  ( , ε  }
+FOLLOW(KABELLINES)={  }  }
+
+FIRST(KABELLINE)= { ( }
+FOLLOW(KABELLINE)={ ( , }  }
+FIRST(KABELSEGMENTS)={ ( }
+FOLLOW(KABELSEGMENTS)={ ; }
+
+FIRST(KABELCONT)={--, ε}
+FOLLOW(KABELCONT)={ ; }
+FIRST(BEND)={krivulja}
+FOLLOW(BEND)={ (  }
+FIRST(BLOK)={kabel, proizvajalciEnergije, baterija, senzorji, ( , let}
+FOLLOW(BLOK)={ : , $ }
+FIRST(BLOKI)= ={kabel, proizvajalciEnergije, baterija, senzorji, ( , let, ε }
+FOLLOW(BLOKI)={ } }
+
+FIRST(BLOKNASLEDNJI)= ={kabel, proizvajalciEnergije, baterija, senzorji, ( , let}
+FOLLOW(BLOKNASLEDNJI)={ kabel, proizvajalciEnergije, baterija, senzorji, ( , let, }  }
+
+FIRST(KONSTRUKTORJI)= {zelenaMreža, let, ε }
+FOLLOW(KONSTRUKTORJI)={ $   }
+
+FIRST(KONSTRUKTORNASLEDNJI)= {zelenaMreža, let}
+FOLLOW(KONSTRUKTORNASLEDNJI)={ zelenaMreža, let, $}
+
+FIRST(KONSTRUKTOR)={zelenaMreža, let}
+FOLLOW(KONSTRUKTOR)= { zelenaMreža, let}
+
+FIRST(ASSIGNMENT)={variable}
+FOLLOW(ASSIGNMENT)={ zelenaMreža, let, : , $  }
+
+FIRST(REASSIGNMENT)={ = }
+FOLLOW(REASSIGNMENT)={ $}
+
+FIRST('ASSIGNMENT)={ Točka, +, -, real, variable2, boolean, get, count, area, kabel, proizvajalciEnergije, baterija, senzorji, SET, string }
+FOLLOW('ASSIGNMENT)={$ } 
+
+FIRST('REASSIGNMENT)={ Točka, +, -, real, variable2, boolean, get, count, area, kabel, proizvajalciEnergije, baterija, senzorji, SET,, string}
+FOLLOW('REASSIGNMENT)={ $}
+
+FIRST(TOČKA)={ (  }
+FOLLOW(TOČKA)={$, -- , » , « , } , ; } 
+
+FIRST(SET)= { ( }
+FOLLOW(SET)= krivulja, črta, box, krog, marker, let, SET, connect,  : , $ }
+FIRST(SETVALUE)={ string, +, -, real, variable2, boolean, get, count, area }
+FOLLOW(SETVALUE)={ ) }
+
+FIRST(PROPERTIES) ={ color, label, value }
+FOLLOW(PROPERTIES)={  ) }
+
+FIRST(PROPERTY)={ color, label, value }
+FOLLOW(PROPERTY)={ ) , »,« }
+
+FIRST(ENTITY)={ string, variable }
+FOLLOW(ENTITY)={ »,« , ) , » , »  ,  }
+
+FIRST(COLOR)={ red, green, blue, yellow, black, white, gray, purple, orange, pink, brown, cyn, mangenta, rgb }
+FOLLOW(COLOR)={ ) , »,« }
+
+FIRST(EXPR)={ zelenaMreža, let}
+FOLLOW(EXPR)={ $ }
+
+FIRST(ADDITIVE)= { +, -, real, variable2, boolean, get, count, area } 
+FOLLOW(ADDITIVE)={$, »,« , ) }
+
+FIRST('ADDITIVE)={ +, - , ε }
+FOLLOW('ADDITIVE)={ $, »,« , ) }
+
+FIRST(MULTIPLICATIVE)= { +, -, real, variable2, boolean, get, count, area } 
+FOLLOW(MULTIPLICATIVE)= { +, -, real, variable2, boolean, get, count, area, $, $, »,« , ) }
+FIRST('MULTIPLICATIVE)={ *, /, ε }
+FOLLOW('MULTIPLICATIVE)={ $ }
+
+FIRST(UNARY)={ +, -, real, variable2, boolean, get, count, area }
+FOLLOW(UNARY)= { +, -, real, variable2, boolean, get, count, area, *, /,  $, »,« , ) }
+
+FIRST(AREAARGS)={ string, variable }
+FOLLOW(AREAARGS)={ ) }
+FIRST(AREAARGS2)={ »,«   , ε }
+FOLLOW(AREAARGS2)={ ) }
+FIRST(GET)={ ( }
+FOLLOW(GET)={ ) , +, -, real, variable2, boolean, get, count, area, *, /,  $, »,« }  
+
+FIRST(PRIMARY)={real, variable2, boolean, get, count, area }
+FOLLOW(PRIMARY)={ ) , +, -, real, variable2, boolean, get, count, area, *, /,  $, »,« }	
+
+
+
+```
+
 
 
 
