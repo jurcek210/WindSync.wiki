@@ -47,7 +47,8 @@
     - **Domača raba** (cenejše, manj zmogljive)
     - **Podjetniška raba** (dražje, a zmogljivejše)
 - Kliknite **"Shrani"** za postavitev vetrnice.
-![image](https://github.com/user-attachments/assets/69a6334f-e630-436a-86d8-a4df8d9cc531)- V obrazcu:
+- V obrazcu:
+![image](https://github.com/user-attachments/assets/69a6334f-e630-436a-86d8-a4df8d9cc531)
 
 ---
 
