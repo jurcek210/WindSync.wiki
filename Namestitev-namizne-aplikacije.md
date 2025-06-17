@@ -18,7 +18,7 @@ Ta GitHub repozitorij vsebuje izvorno kodo za **namizno aplikacijo WindSync**, k
 
 ---
 
-### 🧾 Koraki za namestitev
+###  Koraki za namestitev
 
 #### 1. Kloniraj repozitorij
 
