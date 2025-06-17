@@ -136,7 +136,9 @@ omogoča krajšo in bolj berljivo obliko ukazov.
 line((14.123),(13.123));
 ```
 - Primer s sladkorčkom
+```
 (14.123)--(13.123);
+```
 
 
 
