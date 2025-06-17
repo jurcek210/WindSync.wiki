@@ -81,6 +81,8 @@ nariše črto med podanima točkama
 ```
 line(point,point);
 ```
+![image](https://github.com/user-attachments/assets/3275fdcf-c08a-4e23-94df-2e9ebd11c750)
+
 ### Box WIN-15
 nariše škatlo, kjer sta podani točki nasprotnega kota.
 ```
