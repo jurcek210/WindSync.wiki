@@ -35,6 +35,8 @@ Real: [0-9]+.[0-9]*
 Variable: [a-zA-Z]+[a-zA-Z0-9_]*
 Boolean: true/false
 Point: (real, real)
+Area: (blok1,blok2...)
+Count:(type)
 
 ## Struktura 
 
@@ -85,18 +87,57 @@ nariše škatlo, kjer sta podani točki nasprotnega kota.
 box(point, point);
 
 ```
-### Circle
+### Circle WIN-15
 nariše krog s središčem v point in premerom.
 ```
 circle(point, radius);
 
 ```
 
-### Senzor
+### Marker WIN-15
 nariše eno točko kateri lahko dodamo različne lastnosti.
 ```
+marker(point)(color=..., label="", value=num)
+```
+### Area WIN-15
+vrne skupno površino izbranih blokov.
+```
+let površina = area(baterija, vetrnica)
+```
+
+### Count WIN-15
+vrne koliko je postavljenih teh elementov.
+```
+let stevilo = count(circle)
+```
+
+### Get WIN-15
+pridobimo vrednost lastnosti konstruktorja ali bloka.
+```
+get(imeLastnosti)
+```
+
+### Set WIN-15
+določimo ime in vrednost spremenlčjivke.
+```
+set("senzor.color", "green")
+```
+
+### ConectWIN-15
+samodejno poveže dve točki ali bloka s črto ali krivuljo.
+```
+connect("blok1", "blok2")
 
 ```
+### Sladkorček WIN-15
+omogoča krajšo in bolj berljivo obliko ukazov.
+- Primer brez sladkorčka
+```
+line((14.123),(13.123));
+```
+- Primer s sladkorčkom
+(14.123)--(13.123);
+
 
 
 
