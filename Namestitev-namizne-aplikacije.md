@@ -4,7 +4,7 @@ Ta GitHub repozitorij vsebuje izvorno kodo za **namizno aplikacijo WindSync**, k
 
 ---
 
-###  Zahteve##  Namestitev [Namizne aplikacije](https://github.com/jurcek210/WindSync/wiki/Namizna-aplikacija)
+###  Zahteve za  Namestitev [Namizne aplikacije](https://github.com/jurcek210/WindSync/wiki/Namizna-aplikacija)
 
 Ta GitHub repozitorij vsebuje izvorno kodo za **namizno aplikacijo WindSync**, ki jo lahko lokalno poganjate ali prilagodite po svojih potrebah.
 
