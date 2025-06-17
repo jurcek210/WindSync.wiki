@@ -1,1 +1,1 @@
-- Spletna aplikacija
+- [Spletna aplikacija](https://github.com/jurcek210/WindSync/wiki/Spletna-Aplikacija-Primeri)
