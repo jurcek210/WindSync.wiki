@@ -73,6 +73,7 @@ zelenamreza "test" {
         connect("f6", "f5") ; 
 };
 ```
+# Izhod
 
 ![image](https://github.com/user-attachments/assets/580cdfa8-5206-4a88-b647-360e3030c79a)
 
@@ -113,6 +114,7 @@ zelenamreza "test" {
         circle(vc1, 0.04);
 
 ```
+# Izhod
 ![image](https://github.com/user-attachments/assets/617a530b-17ee-439b-8aa6-6a63ccf01199)
 
 # 3. Primer uporabe Connect
@@ -164,6 +166,7 @@ zelenamreza "test" {
 };
 
 ```
+# Izhod
 ![image](https://github.com/user-attachments/assets/7d3afae6-f591-450e-8687-c08c4fe093fa)
 
 
