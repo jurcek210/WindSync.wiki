@@ -12,10 +12,10 @@
  - [Spletna aplikacija](https://github.com/jurcek210/WindSync/wiki/Spletna-Aplikacija-Primeri)
  - [Spletna storitev](https://github.com/jurcek210/WindSync/wiki/Spletne-storitve-Primer)
  - [Namizna aplikacija](https://github.com/jurcek210/WindSync/wiki/Namizna-aplikacija-primeri)
- - [DSL ZelčenaMreža](https://github.com/jurcek210/WindSync/wiki/DLS-ZelenaMre%C5%BEa)
+ - [DSL ZelenaMreža](https://github.com/jurcek210/WindSync/wiki/DLS-ZelenaMre%C5%BEa)
 
 # [Lastnosti](https://github.com/jurcek210/WindSync/wiki/Lastnosti)
  - [Spletna aplikacija](https://github.com/jurcek210/WindSync/wiki/Spletna-aplikacija)
  - [Spletna storitev](https://github.com/jurcek210/WindSync/wiki/Spletna-storitev)
  - [Namizna aplikacija](https://github.com/jurcek210/WindSync/wiki/Namizna-aplikacija)
- - [DSLCity](https://github.com/jurcek210/WindSync/wiki/ZelenaMre%C5%BEa-(DSL))
+ - [DSL zelenaMreža](https://github.com/jurcek210/WindSync/wiki/ZelenaMre%C5%BEa-(DSL))
