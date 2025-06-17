@@ -19,6 +19,8 @@ Uporabnik želi postaviti vetrnico na zemljevid in preveriti podatke o njeni uč
    - Pričakovani prihodki
    - Čas povrnitve investicije
 5. Uporabnik klikne na vetrnico za prikaz podrobnosti.
+![image](https://github.com/user-attachments/assets/e0f65953-471e-4a9f-b010-3378cc5f6dfe)
+
 
 **Rezultat:**  
 Uporabnik vidi, ali se postavitev vetrnice na določeni lokaciji izplača. Na voljo ima grafične prikaze povračila investicije in druge ključne kazalnike.
@@ -50,6 +52,7 @@ Uporabnik želi na svojem profilu videti vse postavljene vetrnice ter skupne fin
 5. Možnost filtriranja ali razvrščanja vetrnic po:
    - Donosnosti
    - Datumu postavitve
+![image](https://github.com/user-attachments/assets/000d45e0-5786-46e4-9dee-48f34fecaa61)
 
 **Rezultat:**  
 Uporabnik dobi celovit pregled nad svojimi investicijami v vetrnice. S tem lahko spremlja finančno uspešnost in sprejema boljše odločitve za prihodnje postavitve.
