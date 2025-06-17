@@ -3,7 +3,7 @@
 # [Specifikacije](https://github.com/jurcek210/WindSync/wiki/Specifikacije)
 
 # [Navodila za namestitev in prijavo](https://github.com/jurcek210/WindSync/wiki/Navodila-za-namestitev-in-prijavo)
- - [Uporaba SPEEDI](https://github.com/Asos75/speedtest/wiki/Uporaba-SPEEDI)
+ - [Uporaba WindSync](https://github.com/jurcek210/WindSync/wiki/Uporaba-WindSync)
  - [Lastna namestitev storitve in spletne aplikacije](https://github.com/Asos75/speedtest/wiki/Lastna-namestitev-storitve-in-spletne-aplikacije)
  - [Namestitev namizne aplikacije](https://github.com/Asos75/speedtest/wiki/Namestitev-namizne-aplikacije)
  - [Namestitev DSLCity](https://github.com/Asos75/speedtest/wiki/Namestitev-DSLCity)
