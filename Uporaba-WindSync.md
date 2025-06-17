@@ -58,6 +58,9 @@
   - Model vetrnice
   - Skupno proizvedena energija
   - Povprečna hitrost vetra na lokaciji
+- Na voljo imate dodatne možnosti:
+  - Kliknite **"Deaktiviraj vetrnico"**, če vetrnica ni več aktivna.
+  - Kliknite **"Izbriši vetrnico"**, če jo želite trajno odstraniti iz sistema.
 ![image](https://github.com/user-attachments/assets/188165e6-17ef-45ed-9eb3-32eb551ee6a9)
 
 ---
