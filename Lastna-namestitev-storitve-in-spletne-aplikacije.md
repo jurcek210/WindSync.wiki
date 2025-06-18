@@ -1,6 +1,6 @@
-# ⚙️ Implementacija sistema WindSync
+#  Implementacija sistema WindSync
 
-## 💻 Vzpostavitev virtualne naprave (VM)
+##  Vzpostavitev virtualne naprave (VM)
 
 Za razvoj in testiranje sistema WindSync smo uporabili **Microsoft Azure**, kjer smo ustvarili virtualni stroj z naslednjimi lastnostmi:
 
@@ -12,7 +12,7 @@ Za razvoj in testiranje sistema WindSync smo uporabili **Microsoft Azure**, kjer
 
 > Po želji lahko uporabite tudi drugega ponudnika gostovanja.
 
-### 📰 Vizualni prikazi konfiguracije
+###  Vizualni prikazi konfiguracije
 
 - Osnovna konfiguracija VM:&#x20;
 
@@ -22,7 +22,7 @@ Za razvoj in testiranje sistema WindSync smo uporabili **Microsoft Azure**, kjer
 
 ---
 
-## 🌐 Omogočanje povezave (Port Forwarding)
+##  Omogočanje povezave (Port Forwarding)
 
 Za dostop do aplikacije iz brskalnika je treba omogočiti vhodna pravila:
 
@@ -42,7 +42,7 @@ Za dostop do aplikacije iz brskalnika je treba omogočiti vhodna pravila:
 
 ---
 
-## 🐳 Namestitev Docker okolja na VM
+##  Namestitev Docker okolja na VM
 
 Na virtualni napravi bomo za zagon WindSync aplikacije uporabili **Docker**.
 
@@ -71,13 +71,13 @@ sudo usermod -aG docker $USER
 sudo apt install docker-compose -y
 ```
 
-> ⚠️ Po dodajanju uporabnika v Docker skupino se odjavite in ponovno prijavite.
+>  Po dodajanju uporabnika v Docker skupino se odjavite in ponovno prijavite.
 
 ---
 
-## 📦 Docker konfiguracija
+## Docker konfiguracija
 
-### 🔧 Dockerfile za **frontend** (npr. `frontend/Dockerfile`)
+###  Dockerfile za **frontend** (npr. `frontend/Dockerfile`)
 
 ```Dockerfile
 FROM node:18
@@ -89,7 +89,7 @@ EXPOSE 5173
 CMD ["npm", "run", "dev"]
 ```
 
-### 🔧 Dockerfile za **backend** (npr. `backend/Dockerfile`)
+### Dockerfile za **backend** (npr. `backend/Dockerfile`)
 
 ```Dockerfile
 FROM node:18
@@ -103,7 +103,7 @@ CMD ["npm", "start"]
 
 ---
 
-## 💡 Docker Compose konfiguracija (npr. `docker-compose.yml`)
+##  Docker Compose konfiguracija (npr. `docker-compose.yml`)
 
 ```yaml
 version: '3.8'
@@ -124,11 +124,11 @@ services:
       - NODE_ENV=development
 ```
 
-> 💡 Docker Compose poskrbi za avtomatski zagon in povezovanje storitev.
+>  Docker Compose poskrbi za avtomatski zagon in povezovanje storitev.
 
 ---
 
-## 🔄 Zagon sistema
+## Zagon sistema
 
 Po kloniranju repozitorija in pripravi konfiguracije:
 
@@ -139,19 +139,13 @@ docker-compose up --build
 
 ---
 
-## 🔐 Kloniranje zasebnega GitHub repozitorija
+##  Kloniranje GitHub repozitorija
 
-Če je repozitorij zaseben, potrebuješ **osebni dostopni žton (Personal Access Token)**:
-
-1. Ustvari žton na [GitHub token settings](https://github.com/settings/tokens).
-2. Določi dostop za `repo`.
-3. Kloniraj projekt:
 
 ```bash
-git clone https://<TOKEN>@github.com/jurcek210/WindSync.git
+git clone https://github.com/jurcek210/WindSync.git
 ```
 
-Zamenjaj `<TOKEN>` s tvojim dejanskim žtonom.
 
 ---
 
