@@ -14,11 +14,17 @@ Za razvoj in testiranje sistema WindSync smo uporabili **Microsoft Azure**, kjer
 
 ###  Vizualni prikazi konfiguracije
 
-- Osnovna konfiguracija VM:&#x20;
+- Osnovna konfiguracija 
+![image](https://github.com/user-attachments/assets/f7d081d3-34b0-4589-bd3f-75336e93e828)
 
-- Prikaz diska:&#x20;
 
-- Pregled lastnosti VM:&#x20;
+- Prikaz diska:
+![image4](https://github.com/user-attachments/assets/b150ef96-6c68-4ffc-8fec-5df8be6be9c8)
+
+
+- Pregled lastnosti 
+![image](https://github.com/user-attachments/assets/e34eacf6-bf72-4f5a-8a04-6674fecbb46a)
+
 
 ---
 
@@ -37,6 +43,7 @@ Za dostop do aplikacije iz brskalnika je treba omogočiti vhodna pravila:
    - **Action:** `Allow`
    - **Priority:** nizka številka = visoka prioriteta
    - **Name:** npr. `allow-http`, `allow-frontend`
+![image3](https://github.com/user-attachments/assets/0acf8cb3-8144-4d8d-a480-84f0a0a2c4b0)
 
 
 
@@ -47,6 +54,7 @@ Za dostop do aplikacije iz brskalnika je treba omogočiti vhodna pravila:
 Na virtualni napravi bomo za zagon WindSync aplikacije uporabili **Docker**.
 
 ### Namestitev Docker in Docker Compose
+![image](https://github.com/user-attachments/assets/7e965ef7-c6ec-44a6-899f-dc5e126f4571)
 
 ```bash
 # Namestitev osnovnih paketov
